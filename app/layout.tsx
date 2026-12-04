@@ -11,14 +11,14 @@ export const metadata: Metadata = {
     "https://portfolio-alexander-garcia.vercel.app/"
   ),
   title: "Alexander Portfolio",
-  description: "Developer Portfolio By Alexander Garcia",
+  description: "Full-Stack Software Engineer Portfolio by Alexander García",
   keywords: ["Developer", "Portfolio", "Developer Portfolio", "Alexander Garcia"],
   icons: {
     icon: "/favicon.ico",
   },
   openGraph: {
     title: "Alexander Garcia",
-    description: "Front End Developer",
+    description: "Full-Stack Software Engineer",
     images: "/OpenGraph.jpg",
   },
 };

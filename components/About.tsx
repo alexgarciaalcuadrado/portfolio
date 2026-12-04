@@ -10,17 +10,18 @@ const About = () => (
         EXPLORE NOW
       </p>
       <p className="text-gray-300 text-center">
-        As a passionate developer, bringing beautiful designs to life fills me
-        with joy and excitement. I navigate the intricate connections between
-        server and user to create the perfect harmony and balance. With
-        proficiency in JavaScript and web design libraries, I put together the
-        pieces that make up a project into the best user experience possible.
+        I&apos;m a Software Engineer based in Córdoba, Argentina, with 5+ years
+        of experience building and maintaining web applications. I own frontend
+        architecture, integrate APIs and databases, write automated tests, and
+        collaborate across product and engineering teams.
         <br />
         <br />
-        With a fervor for crafting elegant solutions, I navigate the
-        ever-evolving landscape of software development. My journey involves
-        translating concepts into code, creating seamless user experiences, and
-        constantly pushing the boundaries of what&apos;s possible.
+        I started learning in 2020 through independent study, online courses
+        and hands-on projects, and I&apos;m currently taking AWS courses and
+        building personal projects to get hands-on with IaC and cloud
+        deployment. I use AI-assisted tools like Claude, GitHub Copilot and
+        ChatGPT to speed up debugging and delivery, while reviewing, validating
+        and testing everything they generate.
       </p>
     </div>
   </section>

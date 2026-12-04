@@ -23,10 +23,10 @@ const Banner = () => (
         </span>
       </p>
       <p className="text-md text-gray-200 my-5 max-w-[600px]">
-        Front-end focused Software Engineer with 5+ years of experience building
-        scalable web applications and user-centered interfaces. Strong expertise
-        in React, TypeScript, and modern JavaScript ecosystems, with hands-on
-        experience in backend integration using Node.js, Express, SQL, and Java.
+        Full-Stack Software Engineer with 5+ years of experience building and
+        maintaining web applications and user-facing products. Strong frontend
+        expertise in React, TypeScript, and modern JavaScript, complemented by
+        hands-on backend experience with Node.js, Express, SQL, and Java.
       </p>
       <div className="text-md flex justify-center">
         <Link

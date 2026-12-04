@@ -21,6 +21,8 @@ export interface Project {
   description: string;
 }
 
+export const githubUsername = "alexgarciaalcuadrado";
+
 export const socialIcons: SocialIcon[] = [
   {
     link: "https://github.com/alexgarciaalcuadrado",
@@ -42,32 +44,41 @@ export const socialIcons: SocialIcon[] = [
 export const skills: string[] = [
   "JavaScript (ES6+)",
   "TypeScript",
-  "React.js",
+  "React",
   "React Native",
   "Next.js",
-  "Node.js",
-  "HTML5",
-  "CSS3 / SASS",
+  "HTML",
+  "CSS / Sass / SCSS",
   "Tailwind CSS",
   "Material UI",
   "Bootstrap",
   "Ant Design",
   "Redux",
-  "Webpack / Babel",
+  "Formik",
+  "TanStack",
+  "Yup",
+  "Node.js",
   "Express.js",
+  "Java",
+  "Python",
+  "FastAPI",
   "SQL / PostgreSQL",
   "Sequelize",
-  "REST API",
-  "Jest",
-  "Axios / Postman",
   "Firebase",
   "Supabase",
+  "Jest",
+  "REST APIs",
+  "Axios / Postman",
   "GitHub / GitLab",
-  "WordPress",
+  "Jenkins",
+  "Webpack / Babel",
+  "Kubernetes",
+  "Terraform",
+  "Datadog",
+  "Recurly",
   "Claude",
-  "Java (basics)",
-  "Responsive Design",
-  "Web Accessibility & SEO",
+  "GitHub Copilot",
+  "ChatGPT",
 ];
 
 export const experiences: Experience[] = [
@@ -76,33 +87,33 @@ export const experiences: Experience[] = [
     role: "Software Engineer",
     period: "OCTOBER 2024 - PRESENT, REMOTE",
     description:
-      "Software engineer for the Payments and Logistics team and Members and Storefront team of an e-commerce company. In charge of the Front End infrastructure and UI using React with TypeScript across two projects — added to a second team due to working speed. Implemented game-changing tools for the internal admin interface, including order refunds and user credit management. Helped the backend team when needed, learning Java to deliver high-quality backend contributions. Handled Jest testing for the frontend and Java testing for the backend. Worked with Claude and other AI tools to solve complex bugs and improve code efficiency.",
-    tags: ["React", "Next.js", "TypeScript", "Jest", "Java", "Claude", "Tailwind CSS", "Material UI"],
+      "Own frontend infrastructure and UI development for two e-commerce product teams: Payments & Logistics, and Members & Storefront, working primarily with React and TypeScript. Expanded contribution to a second team in recognition of delivery speed and ability to take on additional ownership. Built internal administration tools supporting key operational workflows, including order refunds and customer credit adjustments. Partner with backend engineers and contribute to Java services with SQL, developing Java skills to support cross-stack delivery. Worked with Recurly for billing processes and Datadog for monitoring. Use AI-assisted tools to investigate complex bugs, improve implementation efficiency, and support code review and quality checks.",
+    tags: ["React", "TypeScript", "Java", "SQL", "Recurly", "Datadog", "Claude"],
   },
   {
     company: "Hyperion360",
     role: "Software Engineer",
     period: "MARCH 2024 - OCTOBER 2024, REMOTE",
     description:
-      "Part of the engineering team for a forecast software that makes sales predictions using linear and weighted calculations. In charge of the Front End infrastructure and UI using SCSS and React with TypeScript. Worked with multiple UI libraries including Formik, React Bootstrap, TanStack, and Yup. Used SQL and Sequelize to create and maintain database tables from an Express server. Implemented Jest testing on the server.",
-    tags: ["React", "TypeScript", "SCSS", "Express.js", "SQL", "Sequelize", "Jest"],
+      "Developed frontend infrastructure and interfaces for a sales-forecasting product using React, TypeScript, and SCSS. Built and maintained form-driven interfaces with libraries including Formik, React Bootstrap, TanStack, and Yup. Worked with an Express.js backend and SQL/Sequelize to create and maintain database tables. Implemented Jest tests for server-side functionality.",
+    tags: ["React", "TypeScript", "SCSS", "Formik", "TanStack", "Yup", "Express.js", "SQL", "Sequelize", "Jest"],
   },
   {
     company: "SIS Argentina",
     companyUrl: "https://sisargentina.com/",
-    role: "Front End Developer",
+    role: "Frontend Developer",
     period: "AUGUST 2022 - MARCH 2024, REMOTE",
     description:
-      "In charge of the front-end aspect of multiple projects using React.js and React Native. Took over the maintenance of a video consultation project and implemented the key video call logic using Agora. Maintained and created web design components using MUI and Bootstrap. Developed from scratch a serverless administration software using Supabase and React.js. Maintained WordPress projects.",
-    tags: ["React.js", "React Native", "TypeScript", "JavaScript", "Material UI", "Bootstrap", "Supabase", "WordPress"],
+      "Developed and maintained multiple web and mobile applications using React.js and React Native. Took ownership of maintenance for a video-consultation product and implemented core video-call functionality using Agora. Created and maintained reusable UI components with Material UI and Bootstrap. Built a serverless administration application from the ground up using React and Supabase. Maintained and updated WordPress projects.",
+    tags: ["React", "React Native", "Material UI", "Bootstrap", "Supabase", "Agora", "WordPress"],
   },
   {
     company: "Freelance",
     role: "Developer",
-    period: "JUNE 2022 - OCTOBER 2022",
+    period: "JUNE 2022 - OCTOBER 2022, REMOTE",
     description:
-      "Offered software maintenance services. Maintenance and upgrading of JavaScript projects using React.js and jQuery when needed.",
-    tags: ["React.js", "JavaScript", "jQuery"],
+      "Provided maintenance and upgrade services for JavaScript applications, using React and jQuery as required.",
+    tags: ["React", "JavaScript", "jQuery"],
   },
 ];
 
@@ -113,7 +124,7 @@ export const projects: Project[] = [
     image: "/fabfitfun.png",
     imageAlt: "Fabfitfun",
     description:
-      "Lifestyle e-commerce website. The admin panel is built with Next.js, React, and Tailwind CSS, featuring a dynamic product catalog, user authentication, and seamless checkout and payment process.",
+      "Lifestyle e-commerce platform. I own frontend infrastructure and UI with React and TypeScript across the Payments & Logistics and Members & Storefront teams, including internal admin tools for order refunds and customer credit adjustments.",
   },
   {
     name: "Mediline",
